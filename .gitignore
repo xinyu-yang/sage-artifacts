@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+/runs/
+/testbed/runs/
+
+# Keep the simulation inputs and recorded testbed measurements.
+!/experiments.csv
+!/data/**/*.csv
+!/testbed/logs/
+!/testbed/logs/**/*.log
+
+# The parent repository ignores PNG files and directories beginning with log.
+!/testbed/megatron-lm/**/*.png
+!/testbed/vllm/**/*.png
+!/testbed/vllm/docs/assets/logos/
+!/testbed/vllm/vllm/logging_utils/

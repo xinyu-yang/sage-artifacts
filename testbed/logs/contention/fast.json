@@ -1,0 +1,114 @@
+{
+  "balanced": {
+    "flow_count": 8,
+    "bytes_per_flow": 1073741824,
+    "finish_time_sec": 0.9606692790985107,
+    "senders": [
+      {
+        "flow_index": 0,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9416883940575644,
+        "gbps": 9.121843962616476
+      },
+      {
+        "flow_index": 1,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.935861665988341,
+        "gbps": 9.17863708300134
+      },
+      {
+        "flow_index": 2,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9435597059782594,
+        "gbps": 9.103753093286414
+      },
+      {
+        "flow_index": 3,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9422567849978805,
+        "gbps": 9.116341456771067
+      },
+      {
+        "flow_index": 4,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9574789599282667,
+        "gbps": 8.971408199553071
+      },
+      {
+        "flow_index": 5,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9456180490087718,
+        "gbps": 9.083936797742233
+      },
+      {
+        "flow_index": 6,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9605020090239123,
+        "gbps": 8.943171915620791
+      },
+      {
+        "flow_index": 7,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.916845585918054,
+        "gbps": 9.369009050088565
+      }
+    ],
+    "background_bytes": 0
+  },
+  "contention": {
+    "flow_count": 8,
+    "bytes_per_flow": 1073741824,
+    "finish_time_sec": 1.8482282161712646,
+    "senders": [
+      {
+        "flow_index": 0,
+        "bytes": 1073741824,
+        "elapsed_sec": 1.8480421249987558,
+        "gbps": 4.648127050678449
+      },
+      {
+        "flow_index": 1,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9580813649808988,
+        "gbps": 8.965767319951219
+      },
+      {
+        "flow_index": 2,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9536345480009913,
+        "gbps": 9.00757487237246
+      },
+      {
+        "flow_index": 3,
+        "bytes": 1073741824,
+        "elapsed_sec": 1.0842631729319692,
+        "gbps": 7.9223705152429496
+      },
+      {
+        "flow_index": 4,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9874003819422796,
+        "gbps": 8.699545543119044
+      },
+      {
+        "flow_index": 5,
+        "bytes": 1073741824,
+        "elapsed_sec": 0.9979980029165745,
+        "gbps": 8.607166113455698
+      },
+      {
+        "flow_index": 6,
+        "bytes": 1073741824,
+        "elapsed_sec": 1.0903349759755656,
+        "gbps": 7.8782528133743925
+      },
+      {
+        "flow_index": 7,
+        "bytes": 1073741824,
+        "elapsed_sec": 1.0751229369780049,
+        "gbps": 7.989723125194319
+      }
+    ],
+    "background_bytes": 1073741824
+  }
+}

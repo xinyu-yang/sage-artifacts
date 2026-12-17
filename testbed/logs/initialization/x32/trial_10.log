@@ -1,0 +1,37 @@
+[REALTIME] GPUS_PER_NODE: 8
+[REALTIME] WORLD_SIZE: 32
+[REALTIME]   ffn_hidden_size ................................. 14336
+[REALTIME]   hidden_size ..................................... 4096
+[REALTIME]   num_layers ...................................... 16
+[REALTIME]   tensor_model_parallel_size ...................... 8
+[REALTIME]   vocab_size ...................................... 128256
+STAGED INITIALIZATION TIMING REPORT
+[REALTIME] ======================================================================
+[REALTIME] Stage 1 (CPU Preparation):
+[REALTIME]   argument_parsing                             :    0.004s
+[REALTIME]   checkpoint_args_load                         :    0.000s
+[REALTIME]   argument_validation                          :    0.002s
+[REALTIME]   SUBTOTAL                                     :    0.006s
+[REALTIME] Stage 2 (NCCL + JIT Warmup):
+[REALTIME]   set_global_variables                         :    0.000s
+[REALTIME]   setup_logging                                :    0.000s
+[REALTIME]   rerun_state_init                             :    0.000s
+[REALTIME]   torch_distributed_init                       :    0.186s
+[REALTIME]   model_parallel_init                          :    1.181s
+[REALTIME]   random_seed_setup                            :    0.005s
+[REALTIME]   moe_setup                                    :    0.000s
+[REALTIME]   autoresume_init                              :    0.000s
+[REALTIME]   compile_dependencies                         :    1.046s
+[REALTIME]   tp_communicators                             :    0.000s
+[REALTIME]   jit_warmup                                   :    4.653s
+[REALTIME]   checkpointing_context                        :    0.000s
+[REALTIME]   data_iterators                               :    0.635s
+[REALTIME]   SUBTOTAL                                     :    7.705s
+[REALTIME] Stage 3 (Model Memory):
+[REALTIME]   model_build                                  :    0.134s
+[REALTIME]   optimizer_creation                           :    0.016s
+[REALTIME]   scheduler_creation                           :    0.000s
+[REALTIME]   SUBTOTAL                                     :    0.150s
+[REALTIME] ----------------------------------------------------------------------
+[REALTIME] GRAND TOTAL                                    :    7.861s
+[REALTIME] ======================================================================

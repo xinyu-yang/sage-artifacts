@@ -1,0 +1,114 @@
+id,figures,input,topo,rounds,system,allocator,routing,oversub,load,scheduler,ratio,seed,track
+crux-dp_3d_ep-os4-L1-fifo-Consolidation,7 8 11 12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1-fifo-Crux,7 8 11 12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1-fifo-MonkeyTree,7 8 11 12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1-fifo-Quota,7,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Quota,consolidation,partition,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1-fifo-SAGE,7 8 11 12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-Consolidation,7 8 11 12 13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-Crux,7 8 11 12 13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-MonkeyTree,7 8 11 12 13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-Quota,7,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Quota,consolidation,partition,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-32,7 8 11 12,data/lucid_32/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1,fifo,1,1234,1
+crux-dp_3d-os4-L1-fifo-Consolidation,8,data/monkeytree/crux__dp_3d.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+crux-dp_3d-os4-L1-fifo-Crux,8,data/monkeytree/crux__dp_3d.csv,crux-single,2,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+crux-dp_3d-os4-L1-fifo-MonkeyTree,8,data/monkeytree/crux__dp_3d.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+crux-dp_3d-os4-L1-fifo-SAGE,8,data/monkeytree/crux__dp_3d.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os1-L1-fifo-Consolidation,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,1,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os1-L1-fifo-Crux,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,1,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os1-L1-fifo-MonkeyTree,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,1,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os1-L1-fifo-SAGE,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,1,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os2-L1-fifo-Consolidation,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,2,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os2-L1-fifo-Crux,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,2,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os2-L1-fifo-MonkeyTree,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,2,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os2-L1-fifo-SAGE,8,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,2,1.0,fifo,1,1234,0
+crux-dp_only-os4-L1-fifo-Consolidation,8,data/monkeytree/crux__dp_only.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+crux-dp_only-os4-L1-fifo-Crux,8,data/monkeytree/crux__dp_only.csv,crux-single,2,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+crux-dp_only-os4-L1-fifo-MonkeyTree,8,data/monkeytree/crux__dp_only.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+crux-dp_only-os4-L1-fifo-SAGE,8,data/monkeytree/crux__dp_only.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,0
+lucid-dp_3d-os4-L1-fifo-Consolidation,8,data/monkeytree/lucid__dp_3d.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+lucid-dp_3d-os4-L1-fifo-Crux,8,data/monkeytree/lucid__dp_3d.csv,lucid,1,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+lucid-dp_3d-os4-L1-fifo-MonkeyTree,8,data/monkeytree/lucid__dp_3d.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+lucid-dp_3d-os4-L1-fifo-SAGE,8,data/monkeytree/lucid__dp_3d.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os1-L1-fifo-Consolidation,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,1,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os1-L1-fifo-Crux,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,1,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os1-L1-fifo-MonkeyTree,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,1,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os1-L1-fifo-SAGE,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,1,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os2-L1-fifo-Consolidation,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,2,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os2-L1-fifo-Crux,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,2,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os2-L1-fifo-MonkeyTree,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,2,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os2-L1-fifo-SAGE,8,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,2,1.0,fifo,1,1234,0
+lucid-dp_only-os4-L1-fifo-Consolidation,8,data/monkeytree/lucid__dp_only.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.0,fifo,1,1234,0
+lucid-dp_only-os4-L1-fifo-Crux,8,data/monkeytree/lucid__dp_only.csv,lucid,1,Crux,consolidation,crux,4,1.0,fifo,1,1234,0
+lucid-dp_only-os4-L1-fifo-MonkeyTree,8,data/monkeytree/lucid__dp_only.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.0,fifo,1,1234,0
+lucid-dp_only-os4-L1-fifo-SAGE,8,data/monkeytree/lucid__dp_only.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-Placement-r0-s1234,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Placement,scoring,ecmp,4,1.5,fifo,0,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE,9 13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,1,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.2-s1234,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.2,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.2-s2345,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.2,2345,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.2-s3456,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.2,3456,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.4-s1234,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.4,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.4-s2345,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.4,2345,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.4-s3456,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.4,3456,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.6-s1234,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.6,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.6-s2345,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.6,2345,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.6-s3456,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.6,3456,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.8-s1234,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.8,1234,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.8-s2345,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.8,2345,1
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-r0.8-s3456,9,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.5,fifo,0.8,3456,1
+lucid-dp_3d_ep-os4-L1-fifo-Placement-r0-s1234,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Placement,scoring,ecmp,4,1.0,fifo,0,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE,9 13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,1,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.2-s1234,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.2,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.2-s2345,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.2,2345,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.2-s3456,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.2,3456,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.4-s1234,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.4,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.4-s2345,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.4,2345,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.4-s3456,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.4,3456,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.6-s1234,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.6,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.6-s2345,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.6,2345,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.6-s3456,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.6,3456,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.8-s1234,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.8,1234,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.8-s2345,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.8,2345,1
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-r0.8-s3456,9,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,fifo,0.8,3456,1
+crux-dp_3d_ep-os4-L0.8-fifo-Consolidation,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,0.8,fifo,1,1234,0
+crux-dp_3d_ep-os4-L0.8-fifo-Crux,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,0.8,fifo,1,1234,0
+crux-dp_3d_ep-os4-L0.8-fifo-MonkeyTree,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,0.8,fifo,1,1234,0
+crux-dp_3d_ep-os4-L0.8-fifo-SAGE,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,0.8,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.2-fifo-Consolidation,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.2,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.2-fifo-Crux,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,1.2,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.2-fifo-MonkeyTree,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.2,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.2-fifo-SAGE,11,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.2,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L0.8-fifo-Consolidation,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,4,0.8,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L0.8-fifo-Crux,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,4,0.8,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L0.8-fifo-MonkeyTree,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,0.8,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L0.8-fifo-SAGE,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,0.8,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1.2-fifo-Consolidation,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.2,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1.2-fifo-Crux,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,4,1.2,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1.2-fifo-MonkeyTree,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.2,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1.2-fifo-SAGE,11,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.2,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1-lucid-Consolidation,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.0,lucid,1,1234,0
+crux-dp_3d_ep-os4-L1-lucid-Crux,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,1.0,lucid,1,1234,0
+crux-dp_3d_ep-os4-L1-lucid-MonkeyTree,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.0,lucid,1,1234,0
+crux-dp_3d_ep-os4-L1-lucid-SAGE,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.0,lucid,1,1234,0
+crux-dp_3d_ep-os4-L1-tiresias-Consolidation,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.0,tiresias,1,1234,0
+crux-dp_3d_ep-os4-L1-tiresias-Crux,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,1.0,tiresias,1,1234,0
+crux-dp_3d_ep-os4-L1-tiresias-MonkeyTree,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.0,tiresias,1,1234,0
+crux-dp_3d_ep-os4-L1-tiresias-SAGE,12,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE,rescheduler,ecmp,4,1.0,tiresias,1,1234,0
+lucid-dp_3d_ep-os4-L1-lucid-Consolidation,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.0,lucid,1,1234,0
+lucid-dp_3d_ep-os4-L1-lucid-Crux,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,4,1.0,lucid,1,1234,0
+lucid-dp_3d_ep-os4-L1-lucid-MonkeyTree,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.0,lucid,1,1234,0
+lucid-dp_3d_ep-os4-L1-lucid-SAGE,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,lucid,1,1234,0
+lucid-dp_3d_ep-os4-L1-tiresias-Consolidation,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Consolidation,consolidation,ecmp,4,1.0,tiresias,1,1234,0
+lucid-dp_3d_ep-os4-L1-tiresias-Crux,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,Crux,consolidation,crux,4,1.0,tiresias,1,1234,0
+lucid-dp_3d_ep-os4-L1-tiresias-MonkeyTree,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,MonkeyTree,monkeytree,monkeytree,4,1.0,tiresias,1,1234,0
+lucid-dp_3d_ep-os4-L1-tiresias-SAGE,12,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE,rescheduler,ecmp,4,1.0,tiresias,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-Consolidation,13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Consolidation,consolidation,ecmp,4,1.5,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-Crux,13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,Crux,consolidation,crux,4,1.5,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-MonkeyTree,13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,MonkeyTree,monkeytree,monkeytree,4,1.5,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-Crux,13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE-Crux,rescheduler,crux,4,1.5,fifo,1,1234,0
+crux-dp_3d_ep-os4-L1.5-fifo-SAGE-PR,13,data/monkeytree/crux__dp_3d_ep.csv,crux-single,2,SAGE-PR,rescheduler,monkeytree,4,1.5,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-Crux,13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE-Crux,rescheduler,crux,4,1.0,fifo,1,1234,0
+lucid-dp_3d_ep-os4-L1-fifo-SAGE-PR,13,data/monkeytree/lucid__dp_3d_ep.csv,lucid,1,SAGE-PR,rescheduler,monkeytree,4,1.0,fifo,1,1234,0
+meta-heavy3-dp_3d_ep-os4-L0.8-fifo-Consolidation,14,data/monkeytree/meta-heavy3__dp_3d_ep.csv,meta,1,Consolidation,consolidation,ecmp,4,0.8,fifo,1,1234,0
+meta-heavy3-dp_3d_ep-os4-L0.8-fifo-Crux,14,data/monkeytree/meta-heavy3__dp_3d_ep.csv,meta,1,Crux,consolidation,crux,4,0.8,fifo,1,1234,0
+meta-heavy3-dp_3d_ep-os4-L0.8-fifo-MonkeyTree,14,data/monkeytree/meta-heavy3__dp_3d_ep.csv,meta,1,MonkeyTree,monkeytree,monkeytree,4,0.8,fifo,1,1234,0
+meta-heavy3-dp_3d_ep-os4-L0.8-fifo-SAGE,14,data/monkeytree/meta-heavy3__dp_3d_ep.csv,meta,1,SAGE,rescheduler,ecmp,4,0.8,fifo,1,1234,1

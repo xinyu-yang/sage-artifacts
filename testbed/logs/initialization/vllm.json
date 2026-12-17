@@ -1,0 +1,39 @@
+{
+  "test_suite": "staged_initialization",
+  "all_passed": true,
+  "results": [
+    {
+      "test": "stage1_only",
+      "passed": true,
+      "stage1_time": 3.978499051183462,
+      "stage3_time": 11.277739383047447,
+      "total_time": 15.256724787177518,
+      "stage1_percentage": 26.07701919436328,
+      "mem_after_stage1_mb": 0.0,
+      "mem_after_full_gb": 21.431578624
+    },
+    {
+      "test": "preloaded_weights",
+      "passed": true,
+      "preload_time": 333.1017248139251,
+      "stage1_time": 2.6703445008024573,
+      "stage3_time": 8.214380211895332,
+      "overlapped_time": 335.77206931472756,
+      "blocking_time": 8.214380211895332,
+      "total_time": 343.9864495266229,
+      "blocking_percentage": 2.387995289698055,
+      "overlapped_percentage": 97.61200471030195,
+      "mem_after_stage1_mb": 42.074112,
+      "mem_after_full_gb": 21.538533376
+    },
+    {
+      "test": "full_initialization",
+      "passed": true,
+      "full_time": 10.95144547498785
+    },
+    {
+      "test": "idempotent",
+      "passed": true
+    }
+  ]
+}

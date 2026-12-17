@@ -1,0 +1,14 @@
+[2025-08-15 22:14:12] iteration        1/   65536 | consumed samples:           32 | elapsed time per iteration (ms): 10611.7 | throughput per GPU (TFLOP/s/GPU): 12.5
+[2025-08-15 22:14:16] iteration        2/   65536 | consumed samples:           64 | elapsed time per iteration (ms): 4564.9 | throughput per GPU (TFLOP/s/GPU): 29.0
+[2025-08-15 22:14:21] iteration        3/   65536 | consumed samples:           96 | elapsed time per iteration (ms): 4528.5 | throughput per GPU (TFLOP/s/GPU): 29.3
+[2025-08-15 22:14:25] iteration        4/   65536 | consumed samples:          128 | elapsed time per iteration (ms): 4601.7 | throughput per GPU (TFLOP/s/GPU): 28.8
+[2025-08-15 22:14:30] iteration        5/   65536 | consumed samples:          160 | elapsed time per iteration (ms): 4574.9 | throughput per GPU (TFLOP/s/GPU): 29.0
+[2025-08-15 22:14:35] iteration        6/   65536 | consumed samples:          192 | elapsed time per iteration (ms): 4574.7 | throughput per GPU (TFLOP/s/GPU): 29.0
+[2025-08-15 22:14:39] iteration        7/   65536 | consumed samples:          224 | elapsed time per iteration (ms): 4573.3 | throughput per GPU (TFLOP/s/GPU): 29.0
+[2025-08-15 22:14:44] iteration        8/   65536 | consumed samples:          256 | elapsed time per iteration (ms): 4589.9 | throughput per GPU (TFLOP/s/GPU): 28.9
+[2025-08-15 22:14:48] iteration        9/   65536 | consumed samples:          288 | elapsed time per iteration (ms): 4603.7 | throughput per GPU (TFLOP/s/GPU): 28.8
+[2025-08-15 22:14:53] iteration       10/   65536 | consumed samples:          320 | elapsed time per iteration (ms): 4602.1 | throughput per GPU (TFLOP/s/GPU): 28.8
+[2025-08-15 22:14:58] iteration       11/   65536 | consumed samples:          352 | elapsed time per iteration (ms): 4593.9 | throughput per GPU (TFLOP/s/GPU): 28.9
+[2025-08-15 22:15:02] iteration       12/   65536 | consumed samples:          384 | elapsed time per iteration (ms): 4617.5 | throughput per GPU (TFLOP/s/GPU): 28.7
+[2025-08-15 22:15:07] iteration       13/   65536 | consumed samples:          416 | elapsed time per iteration (ms): 4604.7 | throughput per GPU (TFLOP/s/GPU): 28.8
+[2025-08-15 22:15:12] iteration       14/   65536 | consumed samples:          448 | elapsed time per iteration (ms): 4725.2 | throughput per GPU (TFLOP/s/GPU): 28.1
